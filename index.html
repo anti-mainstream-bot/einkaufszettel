@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<!-- © 2026 CP. Alle Rechte vorbehalten. Freie Bausteine: qrcode-generator (MIT, Kazuhiko Arase), Schrift Patrick Hand SC (SIL OFL 1.1). -->
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; manifest-src 'self'; connect-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#161616" media="(prefers-color-scheme: dark)">
+<meta name="description" content="Einkaufsliste zum Abhaken. Die Liste steckt im Link und liegt auf keinem Server.">
+<title>Einkaufsliste</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="seite.css">
+</head>
+<body>
+<main>
+  <header><h1>Einkaufsliste</h1><p id="stand" role="status"></p></header>
+  <p id="hinweis" class="kasten" hidden></p>
+  <button id="letzte" class="knopf" hidden>Letzte Liste zeigen</button>
+  <ul id="offen"></ul>
+  <h2 id="wagen" hidden></h2>
+  <ul id="fertig"></ul>
+  <p id="offline" hidden>Gespeichert – geht auch ohne Empfang.</p>
+  <noscript><p class="kasten">Diese Seite braucht JavaScript.</p></noscript>
+</main>
+<footer id="fuss" hidden><button id="weitergeben" class="knopf">Weitergeben</button></footer>
+
+<dialog id="wahl" aria-labelledby="wahl-titel">
+  <h2 id="wahl-titel">Weitergeben</h2>
+  <p id="wahl-text"></p>
+  <button id="verschicken" class="knopf">Verschicken</button>
+  <button id="qr-zeigen" class="knopf">QR-Code zeigen</button>
+  <button class="knopf leise" data-zu>Schließen</button>
+</dialog>
+
+<dialog id="code" aria-labelledby="code-text">
+  <canvas id="qr" role="img" aria-label="QR-Code mit der Einkaufsliste"></canvas>
+  <p id="code-text"></p>
+  <div class="reihe" id="blaettern" hidden><button id="vor" class="knopf">Zurück</button><button id="naechster" class="knopf">Weiter</button></div>
+  <button class="knopf leise" data-zu>Schließen</button>
+</dialog>
+<script src="zettel.js"></script>
+<script src="qrcode.js"></script>
+<script src="seite.js"></script>
+</body>
+</html>

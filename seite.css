@@ -1,0 +1,43 @@
+/* © 2026 CP. Alle Rechte vorbehalten. */
+@font-face { font-family: Hand; src: url(PatrickHandSC.woff2) format('woff2'); font-display: swap; }
+:root { --tinte: #111; --papier: #fff; --grau: #444; --matt: #6e6e6e; --schraffur: #c6c6c6; color-scheme: light dark; }
+@media (prefers-color-scheme: dark) { :root { --tinte: #e6e6e6; --papier: #161616; --grau: #a6a6a6; --matt: #8a8a8a; --schraffur: #484848; } }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--papier); color: var(--tinte); font: 1.375rem/1.25 Hand, 'Comic Sans MS', sans-serif; }
+main { max-width: 34rem; margin: 0 auto; padding: calc(16px + env(safe-area-inset-top)) 16px 7.5rem; }
+header { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 1rem; margin-bottom: .5rem; }
+h1 { font-size: 2.1rem; font-weight: 400; margin: 0; }
+h2 { font-size: 1.375rem; font-weight: 400; margin: 1.25rem 0 .25rem; }
+p { margin: .5rem 0; }
+#stand, #offline, #wahl-text { color: var(--grau); }
+#offline { font-size: 1.1rem; margin-top: 1.25rem; }
+ul { list-style: none; margin: 0; padding: 0; }
+li { margin: .55rem 0; }
+
+/* Skizzen-Rahmen: ungleiche Ecken und eine dickere Kante rechts unten */
+.knopf, .zeile, .kasten, dialog { border: 2px solid var(--tinte); border-radius: 14px 9px 16px 8px / 9px 15px 8px 14px; box-shadow: 3px 3px 0 var(--tinte); background: var(--papier); color: var(--tinte); }
+.zeile, .knopf { font: inherit; cursor: pointer; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+.zeile { display: flex; align-items: center; gap: .75rem; width: 100%; min-height: 56px; padding: .5rem .9rem; text-align: left; overflow-wrap: anywhere; }
+li:nth-child(even) .zeile { border-radius: 9px 15px 8px 14px / 14px 8px 16px 9px; }
+.zeile span { min-width: 0; }
+.zeile svg { flex: none; width: 28px; height: 28px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.zeile .haken { visibility: hidden; stroke-width: 2.8; }
+.zeile[aria-checked=true] { color: var(--matt); border-color: var(--matt); box-shadow: none; background: repeating-linear-gradient(135deg, transparent 0 7px, var(--schraffur) 7px 8.2px), var(--papier); }
+.zeile[aria-checked=true] span { text-decoration: line-through; background: var(--papier); padding: 0 .35rem; border-radius: 6px; }
+.zeile[aria-checked=true] .haken { visibility: visible; }
+.kasten { padding: .75rem 1rem; }
+.knopf { display: block; width: 100%; min-height: 56px; padding: .5rem 1rem; margin: .75rem 0 0; }
+.knopf:active, .zeile:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--tinte); }
+.leise { box-shadow: none; }
+.knopf:disabled { color: var(--matt); border-color: var(--matt); border-style: dashed; box-shadow: none; }
+:focus-visible { outline: 3px dashed var(--tinte); outline-offset: 3px; }
+footer { position: fixed; inset: auto 0 0; background: var(--papier); border-top: 2px solid var(--tinte); }
+footer .knopf { max-width: calc(34rem - 32px); width: calc(100% - 32px); margin: 12px auto calc(14px + env(safe-area-inset-bottom)); }
+dialog { width: min(30rem, calc(100vw - 24px)); max-height: calc(100dvh - 24px); overflow: auto; padding: 1rem 1.1rem 1.25rem; margin: auto; }
+dialog::backdrop { background: rgb(0 0 0 / .55); }
+dialog h2 { margin: 0; font-size: 1.7rem; }
+#code { text-align: center; }
+#qr { display: block; margin: 0 auto; background: #fff; }
+.reihe { display: flex; gap: .75rem; }

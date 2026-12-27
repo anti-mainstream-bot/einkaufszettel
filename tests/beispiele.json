@@ -1,0 +1,157 @@
+{
+ "hinweis": "© 2026 CP. Gemeinsame Beispiele für zettel.js und Zettel.kt: beide Seiten müssen genau diese Links erzeugen.",
+ "basis": "https://anti-mainstream-bot.github.io/einkaufszettel/",
+ "max": 900,
+ "faelle": [
+  {
+   "name": "eine Sache",
+   "nummer": "abcd2345",
+   "eintraege": [
+    "Milch"
+   ],
+   "links": [
+    "https://anti-mainstream-bot.github.io/einkaufszettel/#1.abcd2345.1.1.ca04.TWlsY2g"
+   ]
+  },
+  {
+   "name": "Umlaute, Emoji, Sonderzeichen",
+   "nummer": "zz99aa22",
+   "eintraege": [
+    "Äpfel, süß & groß",
+    "½ Bund Möhren",
+    "Käse 🧀 „jung“",
+    "<script>alert(1)</script>",
+    "2 x 1,5 l Wasser + Pfand #1"
+   ],
+   "links": [
+    "https://anti-mainstream-bot.github.io/einkaufszettel/#1.zz99aa22.1.1.c39e.w4RwZmVsLCBzw7zDnyAmIGdyb8OfCsK9IEJ1bmQgTcO2aHJlbgpLw6RzZSDwn6eAIOKAnmp1bmfigJwKPHNjcmlwdD5hbGVydCgxKTwvc2NyaXB0PgoyIHggMSw1IGwgV2Fzc2VyICsgUGZhbmQgIzE"
+   ]
+  },
+  {
+   "name": "Leerraum wird geputzt",
+   "nummer": "leer2222",
+   "eintraege": [
+    "  Brot \n dunkel ",
+    "   ",
+    "Butter\t250 g"
+   ],
+   "links": [
+    "https://anti-mainstream-bot.github.io/einkaufszettel/#1.leer2222.1.1.01d2.QnJvdCBkdW5rZWwKQnV0dGVyIDI1MCBn"
+   ]
+  },
+  {
+   "name": "200 Zeichen",
+   "nummer": "lang2222",
+   "eintraege": [
+    "ääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääää",
+    "Ende"
+   ],
+   "links": [
+    "https://anti-mainstream-bot.github.io/einkaufszettel/#1.lang2222.1.1.8181.w6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpMOkw6TDpApFbmRl"
+   ]
+  },
+  {
+   "name": "lange Liste auf mehrere Codes",
+   "nummer": "viel2222",
+   "eintraege": [
+    "Sache Nr. 1 für die Küche",
+    "Sache Nr. 2 für die Küche",
+    "Sache Nr. 3 für die Küche",
+    "Sache Nr. 4 für die Küche",
+    "Sache Nr. 5 für die Küche",
+    "Sache Nr. 6 für die Küche",
+    "Sache Nr. 7 für die Küche",
+    "Sache Nr. 8 für die Küche",
+    "Sache Nr. 9 für die Küche",
+    "Sache Nr. 10 für die Küche",
+    "Sache Nr. 11 für die Küche",
+    "Sache Nr. 12 für die Küche",
+    "Sache Nr. 13 für die Küche",
+    "Sache Nr. 14 für die Küche",
+    "Sache Nr. 15 für die Küche",
+    "Sache Nr. 16 für die Küche",
+    "Sache Nr. 17 für die Küche",
+    "Sache Nr. 18 für die Küche",
+    "Sache Nr. 19 für die Küche",
+    "Sache Nr. 20 für die Küche",
+    "Sache Nr. 21 für die Küche",
+    "Sache Nr. 22 für die Küche",
+    "Sache Nr. 23 für die Küche",
+    "Sache Nr. 24 für die Küche",
+    "Sache Nr. 25 für die Küche",
+    "Sache Nr. 26 für die Küche",
+    "Sache Nr. 27 für die Küche",
+    "Sache Nr. 28 für die Küche",
+    "Sache Nr. 29 für die Küche",
+    "Sache Nr. 30 für die Küche",
+    "Sache Nr. 31 für die Küche",
+    "Sache Nr. 32 für die Küche",
+    "Sache Nr. 33 für die Küche",
+    "Sache Nr. 34 für die Küche",
+    "Sache Nr. 35 für die Küche",
+    "Sache Nr. 36 für die Küche",
+    "Sache Nr. 37 für die Küche",
+    "Sache Nr. 38 für die Küche",
+    "Sache Nr. 39 für die Küche",
+    "Sache Nr. 40 für die Küche",
+    "Sache Nr. 41 für die Küche",
+    "Sache Nr. 42 für die Küche",
+    "Sache Nr. 43 für die Küche",
+    "Sache Nr. 44 für die Küche",
+    "Sache Nr. 45 für die Küche",
+    "Sache Nr. 46 für die Küche",
+    "Sache Nr. 47 für die Küche",
+    "Sache Nr. 48 für die Küche",
+    "Sache Nr. 49 für die Küche",
+    "Sache Nr. 50 für die Küche",
+    "Sache Nr. 51 für die Küche",
+    "Sache Nr. 52 für die Küche",
+    "Sache Nr. 53 für die Küche",
+    "Sache Nr. 54 für die Küche",
+    "Sache Nr. 55 für die Küche",
+    "Sache Nr. 56 für die Küche",
+    "Sache Nr. 57 für die Küche",
+    "Sache Nr. 58 für die Küche",
+    "Sache Nr. 59 für die Küche",
+    "Sache Nr. 60 für die Küche",
+    "Sache Nr. 61 für die Küche",
+    "Sache Nr. 62 für die Küche",
+    "Sache Nr. 63 für die Küche",
+    "Sache Nr. 64 für die Küche",
+    "Sache Nr. 65 für die Küche",
+    "Sache Nr. 66 für die Küche",
+    "Sache Nr. 67 für die Küche",
+    "Sache Nr. 68 für die Küche",
+    "Sache Nr. 69 für die Küche",
+    "Sache Nr. 70 für die Küche",
+    "Sache Nr. 71 für die Küche",
+    "Sache Nr. 72 für die Küche",
+    "Sache Nr. 73 für die Küche",
+    "Sache Nr. 74 für die Küche",
+    "Sache Nr. 75 für die Küche",
+    "Sache Nr. 76 für die Küche",
+    "Sache Nr. 77 für die Küche",
+    "Sache Nr. 78 für die Küche",
+    "Sache Nr. 79 für die Küche",
+    "Sache Nr. 80 für die Küche",
+    "Sache Nr. 81 für die Küche",
+    "Sache Nr. 82 für die Küche",
+    "Sache Nr. 83 für die Küche",
+    "Sache Nr. 84 für die Küche",
+    "Sache Nr. 85 für die Küche",
+    "Sache Nr. 86 für die Küche",
+    "Sache Nr. 87 für die Küche",
+    "Sache Nr. 88 für die Küche",
+    "Sache Nr. 89 für die Küche",
+    "Sache Nr. 90 für die Küche"
+   ],
+   "links": [
+    "https://anti-mainstream-bot.github.io/einkaufszettel/#1.viel2222.1.5.9fe9.U2FjaGUgTnIuIDEgZsO8ciBkaWUgS8O8Y2hlClNhY2hlIE5yLiAyIGbDvHIgZGllIEvDvGNoZQpTYWNoZSBOci4gMyBmw7xyIGRpZSBLw7xjaGUKU2FjaGUgTnIuIDQgZsO8ciBkaWUgS8O8Y2hlClNhY2hlIE5yLiA1IGbDvHIgZGllIEvDvGNoZQpTYWNoZSBOci4gNiBmw7xyIGRpZSBLw7xjaGUKU2FjaGUgTnIuIDcgZsO8ciBkaWUgS8O8Y2hlClNhY2hlIE5yLiA4IGbDvHIgZGllIEvDvGNoZQpTYWNoZSBOci4gOSBmw7xyIGRpZSBLw7xjaGUKU2FjaGUgTnIuIDEwIGbDvHIgZGllIEvDvGNoZQpTYWNoZSBOci4gMTEgZsO8ciBkaWUgS8O8Y2hlClNhY2hlIE5yLiAxMiBmw7xyIGRpZSBLw7xjaGUKU2FjaGUgTnIuIDEzIGbDvHIgZGllIEvDvGNoZQpTYWNoZSBOci4gMTQgZsO8ciBkaWUgS8O8Y2hlClNhY2hlIE5yLiAxNSBmw7xyIGRpZSBLw7xjaGUKU2FjaGUgTnIuIDE2IGbDvHIgZGllIEvDvGNoZQpTYWNoZSBOci4gMTcgZsO8ciBkaWUgS8O8Y2hlClNhY2hlIE5yLiAxOCBmw7xyIGRpZSBLw7xjaGUKU2FjaGUgTnIuIDE5IGbDvHIgZGllIEvDvGNoZQpTYWNoZSBOci4gMjAgZsO8ciBkaWUgS8O8Y2hlClNhY2hlIE5yLiAyMSBmw7xyIGRpZSBLw7xjaGU",
+    "https://anti-mainstream-bot.github.io/einkaufszettel/#1.viel2222.2.5.a855.U2FjaGUgTnIuIDIyIGbDvHIgZGllIEvDvGNoZQpTYWNoZSBOci4gMjMgZsO8ciBkaWUgS8O8Y2hlClNhY2hlIE5yLiAyNCBmw7xyIGRpZSBLw7xjaGUKU2FjaGUgTnIuIDI1IGbDvHIgZGllIEvDvGNoZQpTYWNoZSBOci4gMjYgZsO8ciBkaWUgS8O8Y2hlClNhY2hlIE5yLiAyNyBmw7xyIGRpZSBLw7xjaGUKU2FjaGUgTnIuIDI4IGbDvHIgZGllIEvDvGNoZQpTYWNoZSBOci4gMjkgZsO8ciBkaWUgS8O8Y2hlClNhY2hlIE5yLiAzMCBmw7xyIGRpZSBLw7xjaGUKU2FjaGUgTnIuIDMxIGbDvHIgZGllIEvDvGNoZQpTYWNoZSBOci4gMzIgZsO8ciBkaWUgS8O8Y2hlClNhY2hlIE5yLiAzMyBmw7xyIGRpZSBLw7xjaGUKU2FjaGUgTnIuIDM0IGbDvHIgZGllIEvDvGNoZQpTYWNoZSBOci4gMzUgZsO8ciBkaWUgS8O8Y2hlClNhY2hlIE5yLiAzNiBmw7xyIGRpZSBLw7xjaGUKU2FjaGUgTnIuIDM3IGbDvHIgZGllIEvDvGNoZQpTYWNoZSBOci4gMzggZsO8ciBkaWUgS8O8Y2hlClNhY2hlIE5yLiAzOSBmw7xyIGRpZSBLw7xjaGUKU2FjaGUgTnIuIDQwIGbDvHIgZGllIEvDvGNoZQpTYWNoZSBOci4gNDEgZsO8ciBkaWUgS8O8Y2hlClNhY2hlIE5yLiA0MiBmw7xyIGRpZSBLw7xjaGU",
+    "https://anti-mainstream-bot.github.io/einkaufszettel/#1.viel2222.3.5.ab9e.U2FjaGUgTnIuIDQzIGbDvHIgZGllIEvDvGNoZQpTYWNoZSBOci4gNDQgZsO8ciBkaWUgS8O8Y2hlClNhY2hlIE5yLiA0NSBmw7xyIGRpZSBLw7xjaGUKU2FjaGUgTnIuIDQ2IGbDvHIgZGllIEvDvGNoZQpTYWNoZSBOci4gNDcgZsO8ciBkaWUgS8O8Y2hlClNhY2hlIE5yLiA0OCBmw7xyIGRpZSBLw7xjaGUKU2FjaGUgTnIuIDQ5IGbDvHIgZGllIEvDvGNoZQpTYWNoZSBOci4gNTAgZsO8ciBkaWUgS8O8Y2hlClNhY2hlIE5yLiA1MSBmw7xyIGRpZSBLw7xjaGUKU2FjaGUgTnIuIDUyIGbDvHIgZGllIEvDvGNoZQpTYWNoZSBOci4gNTMgZsO8ciBkaWUgS8O8Y2hlClNhY2hlIE5yLiA1NCBmw7xyIGRpZSBLw7xjaGUKU2FjaGUgTnIuIDU1IGbDvHIgZGllIEvDvGNoZQpTYWNoZSBOci4gNTYgZsO8ciBkaWUgS8O8Y2hlClNhY2hlIE5yLiA1NyBmw7xyIGRpZSBLw7xjaGUKU2FjaGUgTnIuIDU4IGbDvHIgZGllIEvDvGNoZQpTYWNoZSBOci4gNTkgZsO8ciBkaWUgS8O8Y2hlClNhY2hlIE5yLiA2MCBmw7xyIGRpZSBLw7xjaGUKU2FjaGUgTnIuIDYxIGbDvHIgZGllIEvDvGNoZQpTYWNoZSBOci4gNjIgZsO8ciBkaWUgS8O8Y2hlClNhY2hlIE5yLiA2MyBmw7xyIGRpZSBLw7xjaGU",
+    "https://anti-mainstream-bot.github.io/einkaufszettel/#1.viel2222.4.5.73ce.U2FjaGUgTnIuIDY0IGbDvHIgZGllIEvDvGNoZQpTYWNoZSBOci4gNjUgZsO8ciBkaWUgS8O8Y2hlClNhY2hlIE5yLiA2NiBmw7xyIGRpZSBLw7xjaGUKU2FjaGUgTnIuIDY3IGbDvHIgZGllIEvDvGNoZQpTYWNoZSBOci4gNjggZsO8ciBkaWUgS8O8Y2hlClNhY2hlIE5yLiA2OSBmw7xyIGRpZSBLw7xjaGUKU2FjaGUgTnIuIDcwIGbDvHIgZGllIEvDvGNoZQpTYWNoZSBOci4gNzEgZsO8ciBkaWUgS8O8Y2hlClNhY2hlIE5yLiA3MiBmw7xyIGRpZSBLw7xjaGUKU2FjaGUgTnIuIDczIGbDvHIgZGllIEvDvGNoZQpTYWNoZSBOci4gNzQgZsO8ciBkaWUgS8O8Y2hlClNhY2hlIE5yLiA3NSBmw7xyIGRpZSBLw7xjaGUKU2FjaGUgTnIuIDc2IGbDvHIgZGllIEvDvGNoZQpTYWNoZSBOci4gNzcgZsO8ciBkaWUgS8O8Y2hlClNhY2hlIE5yLiA3OCBmw7xyIGRpZSBLw7xjaGUKU2FjaGUgTnIuIDc5IGbDvHIgZGllIEvDvGNoZQpTYWNoZSBOci4gODAgZsO8ciBkaWUgS8O8Y2hlClNhY2hlIE5yLiA4MSBmw7xyIGRpZSBLw7xjaGUKU2FjaGUgTnIuIDgyIGbDvHIgZGllIEvDvGNoZQpTYWNoZSBOci4gODMgZsO8ciBkaWUgS8O8Y2hlClNhY2hlIE5yLiA4NCBmw7xyIGRpZSBLw7xjaGU",
+    "https://anti-mainstream-bot.github.io/einkaufszettel/#1.viel2222.5.5.106a.U2FjaGUgTnIuIDg1IGbDvHIgZGllIEvDvGNoZQpTYWNoZSBOci4gODYgZsO8ciBkaWUgS8O8Y2hlClNhY2hlIE5yLiA4NyBmw7xyIGRpZSBLw7xjaGUKU2FjaGUgTnIuIDg4IGbDvHIgZGllIEvDvGNoZQpTYWNoZSBOci4gODkgZsO8ciBkaWUgS8O8Y2hlClNhY2hlIE5yLiA5MCBmw7xyIGRpZSBLw7xjaGU"
+   ]
+  }
+ ]
+}
